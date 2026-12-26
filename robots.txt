@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://brsata.github.io/sitemap.xml
+Sitemap: https://barisata.me/sitemap.xml
